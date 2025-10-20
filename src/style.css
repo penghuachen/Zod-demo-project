@@ -5,5 +5,10 @@ body {
   padding: 2rem;
   background: linear-gradient(135deg, #ff6b35 0%, #f7931e 50%, #fdc830 100%);
   position: relative;
-  height: 100vh;
+}
+
+@media screen and (min-width: 1200px) {
+  body {
+    height: 100vh;
+  }
 }
